@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "LSkSpT9IxLM=",
+  "dgSpecHash": "RTfNwZ7IRLk=",
   "success": true,
   "projectFilePath": "C:\\Users\\HP\\source\\repos\\DevHabit\\DevHabit\\DevHabit.Api\\DevHabit.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\HP\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
-    "C:\\Users\\HP\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+    "C:\\Users\\HP\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\sonaranalyzer.csharp\\10.23.0.137933\\sonaranalyzer.csharp.10.23.0.137933.nupkg.sha512"
   ],
   "logs": []
 }
